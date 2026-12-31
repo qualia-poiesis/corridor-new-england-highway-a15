@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 37248,
-    "path": "\\\\?\\C:\\github\\poiesis\\corridor-new-england-highway-a15\\dist\\corridor-new-england-highway-a15.10d",
+    "path": "\\/?/<workspace>/poiesis/corridor-new-england-highway-a15/dist/corridor-new-england-highway-a15.10d",
     "sha256": "0c9ead085d1582a689cc165d31f39eb77ff6901f92c55689c4369890d0b5cb93"
   },
   "textures": {
